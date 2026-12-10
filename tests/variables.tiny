@@ -1,0 +1,8 @@
+int x;
+bool result;
+x = 5;
+x = x + 3;
+result = x >= 8 && !(x == 9);
+print x;
+print result;
+print false || x != 0;

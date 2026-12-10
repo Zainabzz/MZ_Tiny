@@ -1,0 +1,8 @@
+int x;
+x = 10;
+{
+    bool x;
+    x = true;
+    print x;
+}
+print x;

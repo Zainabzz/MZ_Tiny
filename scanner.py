@@ -12,6 +12,17 @@ join them into a big regex with named groups, joined by "|".
 import re
 from dataclasses import dataclass
 
+class TinyError(Exception):
+    """Base error shared by the compiler stages."""
+
+
+    def __init__(self, messages):
+        if isinstance(messages, str):
+            messages = [messages]
+
+        self.messages = messages
+        super().__init__("\n".join(messages))
+
 # these are the words that look like identifiers but have a special meaning.
 KEYWORDS = {"int", "bool", "true", "false", "if", "else", "while", "print"}
 

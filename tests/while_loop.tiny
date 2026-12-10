@@ -1,0 +1,19 @@
+int n;
+int sum;
+bool done;
+n = 1;
+sum = 0;
+done = false;
+while (n <= 10 && !done) {
+    int square;
+    square = n * n;
+    sum = sum + square;
+    if (sum > 30) {
+        done = true;
+    } else {
+        n = n + 1;
+    }
+}
+print sum;
+print n;
+print done;
